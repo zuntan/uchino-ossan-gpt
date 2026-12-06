@@ -1,0 +1,154 @@
+{
+  "taxChart": {
+    "chartType": "line",
+    "xKey": "year",
+    "series": [
+      {
+        "dataKey": "beer",
+        "label": "ビール",
+        "axisLabel": "円",
+        "axisId": "beer"
+      },
+      {
+        "dataKey": "happoshu",
+        "label": "発泡酒（麦芽25%未満）",
+        "axisId": "beer"
+      },
+      {
+        "dataKey": "third",
+        "label": "第三のビール",
+        "axisId": "beer"
+      }
+    ],
+    "data": [
+      {
+        "year": "2020年9月",
+        "beer": 77,
+        "happoshu": 46.99,
+        "third": 28
+      },
+      {
+        "year": "2020年10月",
+        "beer": 70,
+        "happoshu": 46.99,
+        "third": 37.8
+      },
+      {
+        "year": "2023年10月",
+        "beer": 63.35,
+        "happoshu": 46.99,
+        "third": 46.99
+      },
+      {
+        "year": "2026年10月",
+        "beer": 54.25,
+        "happoshu": 54.25,
+        "third": 54.25
+      }
+    ],
+    "formattedData": [
+      {
+        "year": "2020年9月",
+        "beer": "77",
+        "happoshu": "46.99",
+        "third": "28"
+      },
+      {
+        "year": "2020年10月",
+        "beer": "70",
+        "happoshu": "46.99",
+        "third": "37.8"
+      },
+      {
+        "year": "2023年10月",
+        "beer": "63.35",
+        "happoshu": "46.99",
+        "third": "46.99"
+      },
+      {
+        "year": "2026年10月",
+        "beer": "54.25",
+        "happoshu": "54.25",
+        "third": "54.25"
+      }
+    ],
+    "axes": [
+      {
+        "id": "beer",
+        "dimension": "y",
+        "domain": [
+          20,
+          100
+        ],
+        "ticks": [
+          {
+            "value": 20,
+            "label": "20"
+          },
+          {
+            "value": 40,
+            "label": "40"
+          },
+          {
+            "value": 60,
+            "label": "60"
+          },
+          {
+            "value": 80,
+            "label": "80"
+          },
+          {
+            "value": 100,
+            "label": "100"
+          }
+        ]
+      }
+    ]
+  },
+  "fuelPrices": [
+    {
+      "name": "ハイオク",
+      "old": 179.6,
+      "now": 180.8
+    },
+    {
+      "name": "レギュラー",
+      "old": 168.8,
+      "now": 169.9
+    },
+    {
+      "name": "軽油",
+      "old": 149.2,
+      "now": 159.5
+    }
+  ],
+  "simulator": {
+    "minHours": 0,
+    "maxHours": 24,
+    "step": 1,
+    "formula": "Math.round(initial * Math.exp(-hours / decay))",
+    "states": [
+      {
+        "name": "頭痛",
+        "initial": 85,
+        "decay": 3.5
+      },
+      {
+        "name": "吐き気",
+        "initial": 95,
+        "decay": 2
+      },
+      {
+        "name": "倦怠感",
+        "initial": 80,
+        "decay": 12
+      },
+      {
+        "name": "後悔",
+        "initial": 100,
+        "decay": 5
+      }
+    ]
+  },
+  "sourceNote": "元の会話は非公開。共有リンクは削除。"
+}

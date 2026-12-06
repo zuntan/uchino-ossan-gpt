@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" role="img" aria-labelledby="title description">
+  <title id="title">二日酔いの設計書を渡されたセンパイ</title>
+  <desc id="description">赤い頭巾のセンパイが頬に手を当て、分厚い二日酔いの設計仕様書を前に困っている。机の端には未開封のビール缶が一本。</desc>
+  <g fill="none" stroke="#34372f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="230" cy="278" rx="195" ry="12" fill="#e9e2cf" stroke="none"/>
+    <path d="M35 247h390m-365 0-7 29m347-29 8 29"/>
+  </g>
+  <g transform="translate(132 16) scale(.9)" stroke="#34372f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 185q3-57 75-57t75 57" fill="#b96d5c"/>
+    <path d="M46 88q-1-63 54-63t54 63v23q-3 43-54 43t-54-43z" fill="#f2d3af"/>
+    <path d="M47 70q-5-49 53-49 56 0 54 49z" fill="#b96d5c"/>
+    <path d="M47 62h106v26H47z" fill="#b96d5c"/>
+    <path d="m153 67 25-9-6 25 15 15-34-9" fill="#b96d5c"/>
+    <path d="m69 95 15-4m31-2 15 6m-59 8 11 1m37 0 10-1m-33 5-4 12h11m-17 14q15-7 28-2" fill="none"/>
+    <path d="m73 159 24 12-24 12m35 0h20" fill="none"/>
+  </g>
+  <g fill="none" stroke="#34372f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M174 166q-16 24-38 42l-16 1M267 165q23-8 9-36l-12-17" stroke-width="15"/>
+    <path d="M174 166q-16 24-38 42l-16 1M267 165q23-8 9-36l-12-17" stroke="#f2d3af" stroke-width="9"/>
+    <path d="m257 106 7 6m-3-10 7 7" stroke="#f2d3af" stroke-width="6"/>
+    <path d="M279 91q-3 9-3 12a4 4 0 0 0 8 0q0-3-5-12" fill="#b9ccc7" stroke-width="2"/>
+    <path d="m128 204 26 0m-25 6 19 0" stroke="#f2d3af" stroke-width="6"/>
+    <path d="m257 169 18-16h130l-18 16z" fill="#e6dcc4"/>
+    <path d="M257 169h130v68H257z" fill="#fffaf0"/>
+    <path d="m387 169 18-16v67l-18 17z" fill="#ddd4bb"/>
+    <path d="M264 218h116m-116 7h116m-116 6h116" stroke="#b6ac94" stroke-width="1.5"/>
+    <path d="m257 169 18-16h130m-18 16v68"/>
+    <rect x="260" y="172" width="124" height="40" rx="3" fill="#e7eddf" stroke="none"/>
+    <path d="m271 146 17-11h104l13 18H275" fill="#f8f5ec" stroke="#a99c7d" stroke-width="2"/>
+    <path d="m290 141 62 0m-69 6 74 0" stroke="#c6bea8" stroke-width="1.5"/>
+    <rect x="66" y="185" width="35" height="55" rx="5" fill="#dfc78b"/>
+    <ellipse cx="83.5" cy="185" rx="17.5" ry="5" fill="#f1eee3"/>
+    <ellipse cx="83.5" cy="184" rx="6" ry="2" fill="#d8d8cf" stroke-width="1.5"/>
+    <path d="M68 232q15 5 31 0" stroke="#b59d66" stroke-width="1.5"/>
+    <path d="m80 202 4-7 4 7-4 7z" fill="#fffaf0" stroke-width="1.5"/>
+    <path d="m75 218 17 0" stroke="#fffaf0" stroke-width="3"/>
+    <path d="m303 111 5-9m6 14 10-4" stroke="#a99c7d" stroke-width="2"/>
+  </g>
+  <g fill="#34372f" font-family="'Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif" text-anchor="middle">
+    <text x="322" y="190" font-size="15" font-weight="700">二日酔い</text>
+    <text x="322" y="205" font-size="10">設計仕様書</text>
+  </g>
+</svg>

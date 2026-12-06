@@ -1,0 +1,59 @@
+.episode-eight .episode-chapter { scroll-margin-top: 24px; }
+.episode-eight .bubble h3 { font-size: 1.08em; line-height: 1.65; margin: 1.7em 0 .75em; }
+.episode-eight .bubble h4 { font-size: 1em; line-height: 1.65; }
+.episode-eight .bubble > :first-child { margin-top: 0; }
+.episode-eight .bubble blockquote { margin: 1em 0; padding-left: 1em; border-left: 3px solid var(--line); }
+.episode-eight .conversation-table { font-size: 12px; }
+.episode-eight .conversation-table table { min-width: 360px; }
+.episode-eight .conversation-table th, .episode-eight .conversation-table td { white-space: normal; }
+.episode-eight pre { max-width: 100%; overflow-x: auto; }
+.episode-widget { margin: 25px 0; padding: 20px; border: 1px solid #bcc6b5; border-radius: 9px; background: #fffdf7; color: var(--ink); }
+.episode-widget svg { display: block; width: 100%; height: auto; }
+.episode-widget figcaption { margin-top: 12px; font-size: 11px; line-height: 1.8; color: var(--muted); }
+.episode-widget figcaption a { display: inline-block; padding: 6px 0; }
+.episode-widget details { margin-top: 14px; font-size: 12px; }
+.episode-widget summary { cursor: pointer; padding: 8px 0; }
+.episode-widget .conversation-table { margin: 8px 0 0; }
+.episode-eight .episode-widget td { white-space: nowrap; }
+.chart-legend { display: flex; flex-wrap: wrap; gap: 6px 15px; margin: 13px 0 0; padding: 0; list-style: none; font-size: 11px; }
+.episode-eight .chart-legend { padding-left: 0; }
+.chart-legend li { display: flex; align-items: center; gap: 6px; }
+.chart-legend span { display: inline-block; width: 18px; height: 3px; background: var(--series-color); }
+.fuel-group + .fuel-group { margin-top: 20px; }
+.fuel-group h4 { margin: 0 0 7px !important; }
+.fuel-row { display: grid; grid-template-columns: 42px minmax(0, 1fr) 65px; gap: 10px; align-items: center; font-size: 12px; }
+.fuel-row + .fuel-row { margin-top: 7px; }
+.fuel-track, .hangover-track { overflow: hidden; border-radius: 20px; background: #ebece5; }
+.fuel-track { height: 12px; }
+.fuel-bar { display: block; height: 100%; background: #9ca3af; }
+.fuel-row.current .fuel-bar { background: #447caf; }
+.fuel-number { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.hangover h3 { margin: 0 0 18px !important; font-size: clamp(17px, 3vw, 22px) !important; }
+.hangover-hours { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: 12px; }
+.hangover-hours > span { white-space: nowrap; }
+.hangover-hours output { font-size: 28px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.hangover input[type="range"] { display: block; width: 100%; min-width: 0; height: 44px; margin: 8px 0 0; accent-color: #bd532b; cursor: pointer; }
+.hangover input:focus-visible, .episode-widget summary:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+.hangover-range-labels { display: flex; justify-content: space-between; margin-bottom: 24px; font-size: 11px; color: var(--muted); }
+.hangover-metric + .hangover-metric { margin-top: 16px; }
+.hangover-metric-label { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 5px; font-size: 13px; font-variant-numeric: tabular-nums; }
+.hangover-track { height: 10px; }
+.hangover-track span { display: block; height: 100%; background: var(--metric-color); }
+.hangover-state { margin-top: 24px; padding-top: 17px; border-top: 1px solid var(--line); }
+.hangover-state > span { display: block; margin-bottom: 5px; font-size: 11px; color: var(--muted); }
+.hangover-state strong { font-size: 14px; }
+.hangover-caption { margin: 16px 0 0 !important; color: var(--muted); font-size: 11px; }
+.episode-pagination { justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+@media (max-width: 700px) {
+  .episode-widget { padding: 14px; margin: 22px 0; }
+  .fuel-row { grid-template-columns: 36px minmax(0, 1fr) 59px; gap: 6px; font-size: 11px; }
+  .hangover-hours { gap: 7px; }
+  .hangover-hours output { font-size: 25px; }
+}
+@media print {
+  .episode-widget { break-inside: avoid; }
+  .hangover input[type="range"] { display: none; }
+}
+
+.episode-eight .hangover-epilogue .making-scene { padding-top: 0; }
+.episode-eight .hangover-epilogue .thought-bubble { position: relative; top: auto; right: auto; display: inline-block; max-width: 100%; margin: 0 0 24px; padding: 14px 22px; transform: rotate(-2deg); }
