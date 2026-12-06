@@ -57,3 +57,8 @@
 
 .episode-eight .hangover-epilogue .making-scene { padding-top: 0; }
 .episode-eight .hangover-epilogue .thought-bubble { position: relative; top: auto; right: auto; display: inline-block; max-width: 100%; margin: 0 0 24px; padding: 14px 22px; transform: rotate(-2deg); }
+
+.fuel-row.reference .fuel-bar { background: #b49662; }
+.episode-eight .fuel-reference-label { margin: 0 0 20px !important; color: var(--muted); font-size: 11px; }
+.episode-eight .fuel-growth { margin: 8px 0 0 !important; color: #775c37; font-size: 11px; }
+.fuel-reference-source p { margin: 10px 0; }

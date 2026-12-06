@@ -150,5 +150,40 @@
       }
     ]
   },
-  "sourceNote": "元の会話は非公開。共有リンクは削除。"
+  "sourceNote": "元の会話は非公開。共有リンクは削除。",
+  "fuelReference2001": {
+    "kind": "editorial-reference-not-in-conversation",
+    "surveyDate": "2001-11-26",
+    "geography": "Japan national average",
+    "unit": "JPY/L",
+    "priceBasis": "tax-inclusive conversion, nominal prices",
+    "surveySource": "https://basyo-navi.com/gass/report/2001/",
+    "taxTreatmentSource": "https://oil-info.ieej.or.jp/price/price.html",
+    "consumptionTaxRate": 0.05,
+    "dieselExciseYenPerLiter": 32.1,
+    "rounding": "ROUND_HALF_UP to 0.1 JPY",
+    "records": [
+      {
+        "name": "ハイオク",
+        "surveyTaxExclusiveYenPerLiter": 113.0,
+        "taxInclusiveExactYenPerLiter": "118.65",
+        "displayTaxInclusiveYenPerLiter": 118.7,
+        "ratioToConversation2026": 1.5
+      },
+      {
+        "name": "レギュラー",
+        "surveyTaxExclusiveYenPerLiter": 101.0,
+        "taxInclusiveExactYenPerLiter": "106.05",
+        "displayTaxInclusiveYenPerLiter": 106.1,
+        "ratioToConversation2026": 1.6
+      },
+      {
+        "name": "軽油",
+        "surveyTaxExclusiveYenPerLiter": 82.0,
+        "taxInclusiveExactYenPerLiter": "84.495",
+        "displayTaxInclusiveYenPerLiter": 84.5,
+        "ratioToConversation2026": 1.9
+      }
+    ]
+  }
 }
